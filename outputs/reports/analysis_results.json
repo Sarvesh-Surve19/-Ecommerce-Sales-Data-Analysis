@@ -1,0 +1,126 @@
+{
+  "total_revenue": 20913891.468000002,
+  "invoice_count": 40077,
+  "average_order_value": 521.8427394266038,
+  "unique_customers": 5878,
+  "unique_products": 4916,
+  "date_min": "2009-12-01 07:45:00",
+  "date_max": "2011-12-09 12:50:00",
+  "raw_rows": 1067371,
+  "raw_columns": [
+    "invoice",
+    "stock_code",
+    "description",
+    "quantity",
+    "invoice_date",
+    "unit_price",
+    "customer_id",
+    "country",
+    "source_sheet"
+  ],
+  "audit": {
+    "before": {
+      "rows": 1067371,
+      "duplicate_rows": 12133,
+      "missing_cells": 247389
+    },
+    "after_valid_sales": {
+      "rows": 1029609,
+      "duplicate_rows": 0,
+      "missing_cells": 236000
+    },
+    "cancelled_rows": 19494,
+    "return_rows": 22950,
+    "non_positive_price_rows": 6207,
+    "unknown_customer_rows": 243007
+  },
+  "cancelled_invoice_count": 8292,
+  "return_revenue": -1527041.43,
+  "top_countries": {
+    "United Kingdom": 17814055.93,
+    "EIRE": 664050.09,
+    "Netherlands": 554230.69,
+    "Germany": 430703.79,
+    "France": 356746.51,
+    "Australia": 169900.61,
+    "Spain": 109127.21,
+    "Switzerland": 100988.99,
+    "Sweden": 91869.82,
+    "Denmark": 69862.19
+  },
+  "top_products": {
+    "22423 \u2014 REGENCY CAKESTAND 3 TIER": 344069.3,
+    "M \u2014 Manual": 340327.63,
+    "DOT \u2014 DOTCOM POSTAGE": 322657.48,
+    "85123A \u2014 WHITE HANGING HEART T-LIGHT HOLDER": 262589.96,
+    "23843 \u2014 PAPER CRAFT , LITTLE BIRDIE": 168469.6,
+    "47566 \u2014 PARTY BUNTING": 149109.35,
+    "85099B \u2014 JUMBO BAG RED RETROSPOT": 148528.63,
+    "84879 \u2014 ASSORTED COLOUR BIRD ORNAMENT": 131817.81,
+    "POST \u2014 POSTAGE": 127597.42,
+    "22086 \u2014 PAPER CHAIN KIT 50'S CHRISTMAS": 123002.89
+  },
+  "top_customers": {
+    "18102.0": 608821.65,
+    "14646.0": 528602.52,
+    "14156.0": 313759.82,
+    "14911.0": 295832.39,
+    "17450.0": 246813.09,
+    "13694.0": 196482.81,
+    "17511.0": 175603.55,
+    "16446.0": 168472.5,
+    "16684.0": 147142.77,
+    "12415.0": 144458.37
+  },
+  "monthly_revenue": {
+    "2009-12": 822483.95,
+    "2010-01": 651155.11,
+    "2010-02": 551504.73,
+    "2010-03": 830915.26,
+    "2010-04": 678875.25,
+    "2010-05": 657705.5,
+    "2010-06": 749537.31,
+    "2010-07": 648810.27,
+    "2010-08": 695251.91,
+    "2010-09": 921696.99,
+    "2010-10": 1161902.22,
+    "2010-11": 1464293.14,
+    "2010-12": 1259083.75,
+    "2011-01": 689811.61,
+    "2011-02": 522545.56,
+    "2011-03": 716215.26,
+    "2011-04": 536968.49,
+    "2011-05": 769296.61,
+    "2011-06": 760547.01,
+    "2011-07": 718076.12,
+    "2011-08": 757841.38,
+    "2011-09": 1056435.19,
+    "2011-10": 1151263.73,
+    "2011-11": 1503866.78,
+    "2011-12": 637808.33
+  },
+  "rfm_segment_counts": {
+    "Developing": 2462,
+    "Champions": 1806,
+    "At risk": 888,
+    "Loyal / high value": 722
+  },
+  "rfm_customers": 5878,
+  "correlations": {
+    "quantity": {
+      "quantity": 1.0,
+      "unit_price": -0.0038,
+      "revenue": 0.8046
+    },
+    "unit_price": {
+      "quantity": -0.0038,
+      "unit_price": 1.0,
+      "revenue": 0.2551
+    },
+    "revenue": {
+      "quantity": 0.8046,
+      "unit_price": 0.2551,
+      "revenue": 1.0
+    }
+  }
+}
